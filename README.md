@@ -26,9 +26,8 @@ App iPhone per imparare l'inglese partendo dall'italiano, pensata attorno a un *
 5. [La pipeline dei contenuti](#la-pipeline-dei-contenuti)
 6. [Test e qualità](#test-e-qualità)
 7. [Cosa dimostra questo progetto](#cosa-dimostra-questo-progetto)
-8. [Provarlo](#provarlo)
 9. [Struttura del repository](#struttura-del-repository)
-10. [Limiti noti e prossimi passi](#limiti-noti-e-prossimi-passi)
+9. [Limiti noti e prossimi passi](#limiti-noti-e-prossimi-passi)
 
 ---
 
